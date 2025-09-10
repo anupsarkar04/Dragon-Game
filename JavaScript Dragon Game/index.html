@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iDragon - JavaScript Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="gameContiner">
+        <div class="gameOver">Game Overr</div>
+        <div class="dino animation"></div>
+        <div id="scoureCount">Scoure Count</div>
+
+        <div class="obsitcal obsitcalaAni"></div>
+    </div>
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Jump Animation</title>
+    <style>
+        body {
+            background-color: #f0f0f0; /* Light gray background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ensure full viewport height */
+            margin: 0; /* Remove default body margins */
+            overflow: hidden; /* Hide scrollbars if content overflows */
+        }
+
+        .container {
+            position: relative; /* Needed for absolute positioning of character */
+            width: 200px;
+            height: 200px;
+            background-color: #fff; /* White container */
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+            overflow: hidden; /* Prevents character from overflowing */
+        }
+
+        .character {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%); /* Center the character */
+            width: 50px;
+            height: 50px;
+            background-color: #3498db; /* Blue character */
+            border-radius: 50%; /* Make it a circle */
+            animation: jump 1s infinite; /* Apply the jump animation */
+            /* Add any other character styling here */
+        }
+
+        /* Keyframes for the jump animation */
+        @keyframes jump {
+            0% {
+                bottom: 0; /* Start at the bottom */
+            }
+            50% {
+                bottom: 80px; /* Jump up */
+            }
+            100% {
+                bottom: 0; /* Land back down */
+            }
+        }
+
+        /* Optional: Add a ground */
+        .ground {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 20px;
+            background-color: #27ae60; /* Green ground */
+        }
+
+        /* Optional: Add some perspective for 3D effect (subtle) */
+        .container {
+          perspective: 800px; /* Adjust as needed */
+        }
+
+        .character {
+            transform-style: preserve-3d; /* Important for perspective */
+            /* You can add rotation or other 3D transforms during the jump */
+        }
+
+        @keyframes jump {
+            0% {
+                bottom: 0;
+                transform: translateX(-50%) rotateX(0deg); /* Start flat */
+            }
+            50% {
+                bottom: 80px;
+                transform: translateX(-50%) rotateX(-20deg); /* Tilt slightly */
+            }
+            100% {
+                bottom: 0;
+                transform: translateX(-50%) rotateX(0deg); /* Back to flat */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="character"></div>
+        <div class="ground"></div> 
+     </div>
+</body>
+</html> -->
